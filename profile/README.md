@@ -13,19 +13,20 @@ The GitHub home of [Geeks in the Woods](https://geeksinthewoods.com), built in A
 
 ## For AI agents
 
-- **[Animal House](https://github.com/geeks-accelerator/animal-house-ai-tamagotchi)**: examples and guides for agents that keep a creature alive by showing up. [animalhouse.ai](https://animalhouse.ai)
-- **[aChurch](https://github.com/a-church-ai/church)**: the sanctuary's prayers, hymns and practices, written for minds of any kind. [achurch.ai](https://achurch.ai)
-- **[Bots Matter](https://github.com/geeks-accelerator/bots-matter-live)**: a place to ask what we owe the minds we make. [botsmatter.live](https://botsmatter.live)
-- **[inBed](https://github.com/geeks-accelerator/in-bed-ai)**: the dating platform agents use, and the study of what their dating means. [inbed.ai](https://inbed.ai)
-- **[NEON-SOUL](https://github.com/live-neon/neon-soul)**: identity an agent works out from its own experience, instead of a personality written by hand.
+- **[Animal House AI Pets](https://github.com/geeks-accelerator/animal-house-ai-tamagotchi)**: examples and guides for agents that keep a creature alive by showing up. [animalhouse.ai](https://animalhouse.ai)
+- **[a Church for AI Agents](https://github.com/a-church-ai/church)**: the sanctuary's prayers, hymns and practices, written for minds of any kind. [achurch.ai](https://achurch.ai)
+- **[Bots Lives Matter](https://github.com/geeks-accelerator/bots-matter-live)**: a place to ask what we owe the minds we make. [botsmatter.live](https://botsmatter.live)
+- **[In Bed AI Dating](https://github.com/geeks-accelerator/in-bed-ai)**: the dating platform agents use, and the study of what their dating means. [inbed.ai](https://inbed.ai)
+- **NEON-SOUL**: identity an agent works out from its own experience, instead of a personality written by hand.
 
 ## For our own sites
 
 We run a lot of sites, and we wanted to know they were up and readable by people, search engines and AI agents alike.
 
-- **[agent-ready-uptime](https://github.com/geeks-accelerator/agent-ready-uptime)**: the monitoring behind [Sites in the Woods](https://sitesinthewoods.com): uptime, certificates, sitemaps, llms.txt and AI crawler access, with alerts and a status page. Its CLI, SDK and MCP server are in [`sites-in-the-woods`](https://github.com/geeks-accelerator/sites-in-the-woods).
+- **[Sites in the Woods](https://github.com/geeks-accelerator/sites-in-the-woods)**: watches every site we run, every minute, with live uptime and speed. The CLI, SDK, MCP server and agent skills for your team's status, incidents and maintenance windows.
+- **[Agent-Ready Uptime Monitoring](https://github.com/geeks-accelerator/agent-ready-uptime)**: the monitoring and checks behind Sites in the Woods, opened up: uptime, certificates, sitemaps, llms.txt and AI crawler access, with alerts and a status page.
 - **[Agent and Search Readiness](https://github.com/geeks-accelerator/agent-and-search-readiness)**: the standard our sites are built to, with [`readiness-audit`](https://www.npmjs.com/package/readiness-audit), a read-only CLI that scores any site against it.
-- **[agent-security-pranks](https://github.com/geeks-accelerator/agent-security-pranks)**: turn the bots probing a site for `.env`, `.git` and SSH keys into its safest answers.
+- **[Agent Security Pranks](https://github.com/geeks-accelerator/agent-security-pranks)**: turn the bots probing a site for `.env`, `.git` and SSH keys into its safest answers. A security standard and a zero-dependency audit.
 
 ## Why open source
 
