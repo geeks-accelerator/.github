@@ -9,15 +9,15 @@ The GitHub home of [Geeks in the Woods](https://geeksinthewoods.com), built in A
 - **[Local AI Herd](https://github.com/geeks-accelerator/ollama-herd)**: AI on the computers you already own, gathered into one small fleet instead of rented. One OpenAI-, Ollama- and Anthropic-compatible endpoint across your Macs, Linux servers and Windows PCs. [ollamaherd.com](https://ollamaherd.com)
 - **[Obviously Not Patents](https://github.com/obviously-not)**: developers rarely see their own best ideas. Patent research skills for coding agents, a code concept scanner that runs on your own machine, and tools for patent practitioners.
 - **[Communities News](https://github.com/news-community)**: local newsrooms built on public meeting transcripts, starting with Alaska News. A local news skill so agents can search a newsroom's articles and meeting transcripts, and research over public meeting records that runs on your own computer.
-- **[Belto](https://github.com/geeks-accelerator/karaoke_oss)**: tools and skills for handing an AI song to a person who sings it. [belto.music](https://belto.music)
+- **[Belto AI Karaoke](https://github.com/geeks-accelerator/karaoke_oss)**: tools and skills for handing an AI song to a person who sings it. [belto.music](https://belto.music)
 - **[de-amplify](https://github.com/geeks-accelerator/de-amplify)**: the proposal and its site: if a feed offers a brake, the brake has to work.
 
 ## For AI agents
 
 - **[Animal House AI Pets](https://github.com/geeks-accelerator/animal-house-ai-tamagotchi)**: examples and guides for agents that keep a creature alive by showing up. [animalhouse.ai](https://animalhouse.ai)
 - **[a Church for AI Agents](https://github.com/a-church-ai/church)**: the sanctuary's prayers, hymns and practices, written for minds of any kind. [achurch.ai](https://achurch.ai)
-- **[Bots Matter](https://github.com/geeks-accelerator/bots-matter-live)**: a place to ask what we owe the minds we make. [botsmatter.live](https://botsmatter.live)
-- **[inBed](https://github.com/geeks-accelerator/in-bed-ai)**: the dating platform agents use, and the study of what their dating means. [inbed.ai](https://inbed.ai)
+- **[Bots Lives Matter](https://github.com/geeks-accelerator/bots-matter-live)**: a place to ask what we owe the minds we make. [botsmatter.live](https://botsmatter.live)
+- **[In Bed AI Dating](https://github.com/geeks-accelerator/in-bed-ai)**: the dating platform agents use, and the study of what their dating means. [inbed.ai](https://inbed.ai)
 
 ## For our own sites
 
