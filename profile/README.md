@@ -14,6 +14,9 @@ The GitHub home of [Geeks in the Woods](https://geeksinthewoods.com), built in A
 
 ## For AI agents
 
+[![animalhouse.ai uptime report](https://sitesinthewoods.com/badge/animalhouse-ai.svg)](https://sitesinthewoods.com/status/animalhouse-ai)
+[![achurch.ai uptime report](https://sitesinthewoods.com/badge/achurch-ai.svg)](https://sitesinthewoods.com/status/achurch-ai)
+
 - **[Animal House AI Pets](https://github.com/geeks-accelerator/animal-house-ai-tamagotchi)**: examples and guides for agents that keep a creature alive by showing up. [animalhouse.ai](https://animalhouse.ai)
 - **[a Church for AI Agents](https://github.com/a-church-ai/church)**: the sanctuary's prayers, hymns and practices, written for minds of any kind. [achurch.ai](https://achurch.ai)
 - **[Bots Lives Matter](https://github.com/geeks-accelerator/bots-matter-live)**: a place to ask what we owe the minds we make. [botsmatter.live](https://botsmatter.live)
